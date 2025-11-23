@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function and Loops</title>
+    <style>
+        h2 {
+            border: 1px solid black;
+            color: rgb(0, 0, 255);
+        }
+
+        h4 {
+            border: 1px solid white;
+        }
+
+        .rollnumber {
+            width: 49%;
+            float: left;
+            background-color: aqua;
+            text-align: center;
+
+        }
+
+        .eb {
+            text-align: center;
+            background-color: bisque;
+            margin-left: 51%;
+        }
+        .a1{
+            font-size: x-large;
+            text-align: center;
+            background-color: violet;
+        }
+    </style>
+</head>
+
+<body>
+    <hr>
+    <div class="rollnumber">
+        <h2 style="color:  rgb(10, 10, 10);">Roll Number in Ascenting Order (610915103001 - 610915103077)<h2> <br>
+                <div>
+                <script>
+                    for (var rollnumbers = 610915103051; rollnumbers <= 610915103077; rollnumbers++) {
+                        document.write("Roll Numbers in Civil - B :" + rollnumbers + "<br>");
+                    }
+                </script></div>
+                <h4>Using for loop</h4>
+    </div>
+    <hr>
+    <div class="eb">
+        <h2 style="color: rgb(10, 10, 10);">Numbers in Decreasing Order (26 > 0)<h2><br>
+                <script>
+                    var electricBill = 26;
+                    while (electricBill > 0) {
+                        document.write("EB Bill for each Second : Rs." + electricBill + "<br>");
+                        electricBill--;
+                    }
+                </script>
+                <h4>Using while loop</h4>
+                <hr>
+    </div>
+    <br>
+    <div class="a1">
+        <h2 style="color: rgb(10, 10, 10);" align = "center"> Entered Number 20051999 but Correct Number 05112002</h2>
+    <div><script>
+       do{
+        document. write("Incorrect number you have been entered. the data will go on sleep mode");
+       } while(false);
+    </script></div>
+    </div>
+</body>
+
+</html>
